@@ -1,7 +1,8 @@
 [package]
 name = "shm-rank-bench"
-version = "0.1.0"
+version = "0.2.0"
 edition = "2021"
+description = "共享内存分段锁排行榜 — 段内跳表 O(log n) 排名查询"
 
 [[bin]]
 name = "bench"
@@ -10,3 +11,4 @@ path = "src/bench.rs"
 [dependencies]
 xxhash-rust = { version = "0.8", features = ["xxh3"] }
 rand = "0.8"
+parking_lot = "0.12"
